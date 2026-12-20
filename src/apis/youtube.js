@@ -1,6 +1,6 @@
 import Axios from 'axios';
 
-const KEY = 'AIzaSyDwocV-uLjVfo5coslNXACTdsshmqISDsA'
+const KEY = process.env.REACT_APP_YOUTUBE_API_KEY
 
 export default Axios.create({
     baseURL:'https://www.googleapis.com/youtube/v3',

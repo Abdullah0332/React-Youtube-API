@@ -26,7 +26,7 @@ A React app that searches YouTube through the YouTube Data API and plays the sel
 ## Getting started
 
 1. Create an API key for the YouTube Data API v3 in the Google Cloud console.
-2. Set it as the `KEY` constant in `src/apis/youtube.js`. The project does not read it from an environment variable.
+2. Copy `.env.example` to `.env` and set `REACT_APP_YOUTUBE_API_KEY`.
 3. Install and start:
 
 ```bash
